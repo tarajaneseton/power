@@ -12,32 +12,40 @@ export default function Home() {
   }
 
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center bg-white px-6">
-      <div className="w-full max-w-md text-center">
-        <h1 className="text-5xl font-bold tracking-tight text-zinc-900">
-          Unlock your power.
+    <main className="flex min-h-screen flex-col items-center justify-center px-6">
+      <div className="w-full max-w-[600px] text-center">
+        <p className="text-2xl font-semibold uppercase tracking-[0.3em] text-foreground sm:text-3xl">
+          Power
+        </p>
+
+        <h1 className="mt-6 font-serif text-2xl leading-tight text-accent sm:text-3xl">
+          The anti-period-tracker that helps you get more done with less.
         </h1>
-        <p className="mt-4 text-lg text-zinc-500">
-          Something new is coming. Be the first to know.
+
+        <p className="mt-6 text-lg text-foreground/70">
+          Built for bleeding women with big dreams, many plates and busy lives — POWER helps you live in rhythm with your cycle and removes the overwhelm.
         </p>
 
         {submitted ? (
-          <p className="mt-10 text-base font-medium text-zinc-700">
+          <p className="mt-10 text-lg text-foreground">
             Thanks — you&apos;re on the list.
           </p>
         ) : (
-          <form onSubmit={handleSubmit} className="mt-10 flex flex-col gap-3 sm:flex-row">
+          <form
+            onSubmit={handleSubmit}
+            className="mt-10 flex flex-col gap-3 sm:flex-row"
+          >
             <input
               type="email"
               required
               placeholder="you@example.com"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="flex-1 rounded-lg border border-zinc-200 bg-zinc-50 px-4 py-3 text-sm text-zinc-900 placeholder:text-zinc-400 focus:border-zinc-400 focus:outline-none"
+              className="flex-1 rounded-md border border-foreground/25 bg-transparent px-4 py-3 text-base text-foreground placeholder:text-foreground/40 focus:border-foreground focus:outline-none focus:ring-1 focus:ring-foreground"
             />
             <button
               type="submit"
-              className="rounded-lg bg-zinc-900 px-5 py-3 text-sm font-medium text-white transition-colors hover:bg-zinc-700"
+              className="rounded-md bg-foreground px-6 py-3 text-base font-medium text-background transition-opacity hover:opacity-90"
             >
               Get early access
             </button>
